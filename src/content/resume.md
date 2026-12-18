@@ -1,7 +1,7 @@
 # 潘洋
 **全栈工程师 / AI 应用工程师（3 年经验）**
 
-panyang20020203@gmail.com | doublewater.vercel.app | github.com/doublewater777 | 杭州
+panyang20020203@gmail.com | doublewaterapps.com | github.com/doublewater777 | 杭州
 杭州电子科技大学 · 信息安全 本科（2019–2023）| CET-6 | 校级一等奖学金
 
 ---

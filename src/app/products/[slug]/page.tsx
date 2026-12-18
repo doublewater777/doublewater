@@ -74,16 +74,29 @@ export default async function ProductDetail(
         )}
       </div>
 
-      {product.url && (
+      {(product.url || (product.links && product.links.length > 0)) && (
       <div className="mt-12 flex flex-wrap gap-3">
-        <a
-          href={product.url}
-          target="_blank"
-          rel="noreferrer"
-          className="inline-flex items-center gap-2 rounded-md bg-[color:var(--color-fg)] px-5 py-2.5 text-[14px] text-[color:var(--color-bg)] transition hover:bg-[color:var(--color-accent)]"
-        >
-          访问产品 <span aria-hidden>↗</span>
-        </a>
+        {product.url && (
+          <a
+            href={product.url}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-2 rounded-md bg-[color:var(--color-fg)] px-5 py-2.5 text-[14px] text-[color:var(--color-bg)] transition hover:bg-[color:var(--color-accent)]"
+          >
+            访问产品 <span aria-hidden>↗</span>
+          </a>
+        )}
+        {product.links?.map((link) => (
+          <a
+            key={link.url}
+            href={link.url}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-2 rounded-md border border-[color:var(--color-border)] px-5 py-2.5 text-[14px] text-[color:var(--color-fg)] transition hover:border-[color:var(--color-fg)]"
+          >
+            {link.label} <span aria-hidden>↗</span>
+          </a>
+        ))}
       </div>
       )}
     </article>

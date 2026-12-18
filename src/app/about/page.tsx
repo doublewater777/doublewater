@@ -31,19 +31,29 @@ export default function AboutPage() {
         <h2>我在做什么</h2>
         <ul>
           <li>
-            <strong>海外 AI 视频站</strong>：<Link href="/products/spitnova">Spitnova</Link>、
+            <strong>海外 Web 产品</strong>：<Link href="/products/spitnova">Spitnova</Link>、
             <Link href="/products/vidlantern">Vidlantern</Link>、
-            <Link href="/products/turnimageintovideo">TurnImageIntoVideo</Link>，从选词、做页面到 Stripe 收款都自己来。
+            <Link href="/products/turnimageintovideo">TurnImageIntoVideo</Link>、
+            <Link href="/products/friendsadvent24">FriendsAdvent24</Link>、
+            <Link href="/products/stock-average-calculators">Stock Average Calculators</Link>，从选词、做页面到 Stripe 收款都自己来。
           </li>
           <li>
-            <strong>建站底座</strong>：这些站都跑在我自己搭的{" "}
+            <strong>建站底座</strong>：AI 视频站都跑在我自己搭的{" "}
             <Link href="/products/launchkit">LaunchKit</Link> 上，开一个新站只需要一条命令。
           </li>
           <li>
-            <strong>Apple 生态小 App</strong>：演唱会倒计时{" "}
-            <Link href="/products/beforeshow">开场前</Link>、用手表翻页的{" "}
+            <strong>Apple 生态 App</strong>：北美考证矩阵{" "}
+            <Link href="/products/prepvale">PrepVale</Link>、演唱会倒计时{" "}
+            <Link href="/products/beforeshow">开场前</Link>、手表翻页阅读器{" "}
             <Link href="/products/pagepilot">PagePilot</Link>、手表打地鼠{" "}
-            <Link href="/products/pocket-mole-watch">Pocket Mole</Link>。
+            <Link href="/products/pocket-mole-watch">Pocket Mole</Link>，以及即将上线的{" "}
+            <Link href="/products/shiftcard">ShiftCard</Link> 和{" "}
+            <Link href="/products/purrfocus">PurrFocus</Link>。
+          </li>
+          <li>
+            <strong>开源与效率工具</strong>：iOS 选品雷达{" "}
+            <Link href="/products/ship-fast">ShipFast</Link>、即刻命令行工具{" "}
+            <Link href="/products/jike-web-cli">Jike Web CLI</Link>。
           </li>
         </ul>
 

@@ -1,3 +1,8 @@
+export type ProductLink = {
+  label: string;
+  url: string;
+};
+
 export type Product = {
   slug: string;
   name: string;
@@ -6,6 +11,8 @@ export type Product = {
   highlights?: string[];
   /** 没有公开地址的产品（比如内部工具）不填 */
   url?: string;
+  /** 附加链接（如官网、App Store 矩阵页等） */
+  links?: ProductLink[];
   platform?: string;
   year: string;
   status: "live" | "building" | "archived";
@@ -52,6 +59,7 @@ export const products: Product[] = [
       "按年订阅或一次买断解锁无限现场"
     ],
     url: "https://apps.apple.com/app/id6780078298",
+    links: [{ label: "官网", url: "https://beforeshow.doublewaterapps.com" }],
     platform: "iOS",
     year: "2026",
     status: "live"
@@ -94,6 +102,7 @@ export const products: Product[] = [
       "多格式电子书解析、分页排版和阅读进度同步"
     ],
     url: "https://apps.apple.com/app/id6760964443",
+    links: [{ label: "官网", url: "https://pagepilot.doublewaterapps.com" }],
     platform: "iOS · iPadOS · macOS · watchOS",
     year: "2026",
     status: "live"
@@ -117,6 +126,100 @@ export const products: Product[] = [
       "面向散户与长期投资者的在线计算器合集：摊薄成本、止盈止损、复利计划、汇率换算等。不需要注册，打开就算。",
     url: "https://www.stockaveragecalculators.com/",
     platform: "Web",
+    year: "2026",
+    status: "live"
+  },
+  {
+    slug: "prepvale",
+    name: "PrepVale（北美考证 App 矩阵）",
+    tagline: "面向美国职业资格认证考试的 iOS 刷题与备考 App 矩阵。",
+    description:
+      "覆盖 CompTIA Security+、FINRA Series 7 / SIE、Series 65 & 66、保险与房产等专业资格考试。以统一的题库工厂、远程配置和自适应刷题引擎，快速复制高质量备考应用。",
+    highlights: [
+      "已上架：Security+ SY0-801 Prep: Cipher、Series 7, SIE Exam Prep: Rally",
+      "审校中：Series 65 & 66 Prep: Finn、CIRE Exam Prep: Nora、Life & Health Prep: Hazel",
+      "Exam Pack 题库工厂 + Cloudflare Worker 远程配置，支持多考试快速扩展"
+    ],
+    url: "https://prep.doublewaterapps.com",
+    links: [
+      {
+        label: "Security+ Cipher (App Store)",
+        url: "https://apps.apple.com/app/id6842058470"
+      },
+      {
+        label: "Series 7 Rally (App Store)",
+        url: "https://apps.apple.com/app/id6841351650"
+      }
+    ],
+    platform: "iOS",
+    year: "2026",
+    status: "live"
+  },
+  {
+    slug: "friendsadvent24",
+    name: "FriendsAdvent24",
+    tagline: "和朋友一起填满的在线倒数日历，每天拆开一句悄悄话。",
+    description:
+      "免费的在线好友倒数日历：分享一个链接，朋友在 24 扇门（或 7 天新年倒计时）后藏下秘密留言，你每天打开一扇门。不用下载 App，也不用注册账号。",
+    highlights: [
+      "支持 24 天圣诞倒数与 7 天新年倒计时两种模式",
+      "零门槛链接分享，打开网页即可参与留言与拆盒"
+    ],
+    url: "https://friendsadvent24.com",
+    platform: "Web",
+    year: "2026",
+    status: "live"
+  },
+  {
+    slug: "shiftcard",
+    name: "ShiftCard: Time Card Calc",
+    tagline: "100% 离线的工时与薪资核算计算器，核对每一张工资单。",
+    description:
+      "为小时工、轮班制与兼职从业者打造的工时与薪资计算工具。记录上下班打卡，自动核算加班费、夜班津贴、小费和实发薪资，全程离线保护隐私。",
+    highlights: [
+      "支持加班倍率、班次津贴、小费与多薪资周期核算",
+      "100% 离线运行，数据仅保存在本地设备",
+      "已提交 App Store 审核"
+    ],
+    url: "https://shiftcard.doublewaterapps.com",
+    platform: "iOS · iPadOS",
+    year: "2026",
+    status: "building"
+  },
+  {
+    slug: "purrfocus",
+    name: "PurrFocus",
+    tagline: "伴着猫咪呼噜声的番茄钟专注计时器。",
+    description:
+      "一款面向 iPhone、iPad 和 Mac 的触感撸猫与番茄钟专注 App。11 只逼真猫咪、温馨房间和柔和呼噜白噪音，陪你安静完成每一次专注，100% 离线且无隐私收集。",
+    highlights: [
+      "11 只不同性格与外观的猫咪，搭配治愈系呼噜声白噪音",
+      "iPhone、iPad 与 Mac 跨端体验，完全离线私密"
+    ],
+    url: "https://purrfocus.doublewaterapps.com",
+    platform: "iOS · iPadOS · macOS",
+    year: "2026",
+    status: "building"
+  },
+  {
+    slug: "ship-fast",
+    name: "ShipFast",
+    tagline: "可审计的 iOS 独立开发选品与市场情报雷达。",
+    description:
+      "结合 Apple L1–L5 分类数据与官方 Apple Ads 热度数据，提供透明可核验的评分公式、交互式审计提示和 MCP Server，帮独立开发者更快发现高潜 iOS 细分赛道。",
+    url: "https://github.com/doublewater777/ship-fast",
+    platform: "开源工具 · MCP",
+    year: "2026",
+    status: "live"
+  },
+  {
+    slug: "jike-web-cli",
+    name: "Jike Web CLI",
+    tagline: "即刻命令行客户端，在终端里刷动态、发帖和搜话题。",
+    description:
+      "面向开发者的即刻（Jike）CLI 工具，支持在终端浏览信息流、发布动态和检索话题，也方便接入各类 AI Agent 工作流。",
+    url: "https://github.com/doublewater777/jike-web-cli",
+    platform: "开源 CLI",
     year: "2026",
     status: "live"
   }

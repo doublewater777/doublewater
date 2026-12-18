@@ -2,7 +2,7 @@ export const site = {
   name: "doublewater",
   title: "doublewater",
   description: "出海，AI 追赶浪潮的人。",
-  url: "https://doublewater.vercel.app",
+  url: "https://doublewaterapps.com",
   author: {
     name: "doublewater",
     handle: "@PanYang0203",
