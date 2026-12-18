@@ -176,3 +176,29 @@
     animation-duration: 0.35s;
   }
 }
+
+/* Keep data tables scrollable within the article on narrow screens. */
+.prose-dw table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  margin: 1.5rem 0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  font-variant-numeric: tabular-nums;
+}
+.prose-dw :is(th, td) {
+  padding: 0.65rem 0.8rem;
+  border-bottom: 1px solid var(--color-border);
+  vertical-align: top;
+  min-width: 5rem;
+}
+.prose-dw th {
+  background: var(--color-bg-elevated);
+  white-space: nowrap;
+  font-weight: 600;
+}
+.prose-dw :is(th, td):not([align]) { text-align: left; }
+.prose-dw td:first-child { min-width: 8rem; }
+.prose-dw td:last-child { min-width: 9rem; }
+.prose-dw pre code { white-space: pre-wrap; overflow-wrap: anywhere; }
