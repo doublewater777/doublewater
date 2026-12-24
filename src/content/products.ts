@@ -96,13 +96,17 @@ export const products: Product[] = [
     name: "PagePilot",
     tagline: "用 Apple Watch 翻页的电子书阅读器。",
     description:
-      "适用于 iPhone、iPad 和 Mac 的阅读器。抬起手腕，点一下手表或转动数码表冠就能翻页，躺着、做饭、跑步机上看书都不用碰屏幕。",
+      "适用于 iPhone、iPad 和 Mac 的本地优先阅读器。转动表冠、轻点手表或纯黑 OLED 盲按即可翻页；也可用 iPhone 遥控 iPad / Mac。支持 EPUB / PDF / TXT / Markdown，文件、Wi-Fi、WebDAV 与系统分享导入。",
     highlights: [
-      "WatchConnectivity 双端通信，翻页几乎没有延迟",
-      "多格式电子书解析、分页排版和阅读进度同步"
+      "Apple Watch / 音量键 / 蓝牙翻页器 / iPhone 遥控 iPad·Mac",
+      "手绘书房界面：书桌、木书架、阅读日历与书摘卡片",
+      "免费核心阅读；Pro 解锁无限书架与笔记、iCloud 同步"
     ],
-    url: "https://apps.apple.com/app/id6760964443",
-    links: [{ label: "官网", url: "https://pagepilot.doublewaterapps.com" }],
+    url: "https://apps.apple.com/app/pagepilot/id6760964443",
+    links: [
+      { label: "官网", url: "https://pagepilot.doublewaterapps.com/" },
+      { label: "GitHub", url: "https://github.com/doublewater777/PagePilot" }
+    ],
     platform: "iOS · iPadOS · macOS · watchOS",
     year: "2026",
     status: "live"
