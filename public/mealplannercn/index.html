@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>备餐官 — 中式家常减脂带饭与一周买菜清单</title>
+    <meta name="description" content="备餐官：不想天天吃水煮鸡胸？周一到周五吃什么、怎么整包买齐不浪费，打开就排好。84 道家常减脂菜、分次备餐、灵动岛计时与系统提醒事项一键导出。" />
+    <link rel="icon" href="./app-icon.png" type="image/png" />
+    <style>
+      :root {
+        --bg: #f9f9f7;
+        --forest-1: #1b4222;
+        --forest-2: #08180b;
+        --card: #ffffff;
+        --line: #e5e7e2;
+        --ink: #16181a;
+        --soft: #585f66;
+        --lime: #8ad62b;
+        --lime-deep: #74c217;
+        --lime-tint: #edf9da;
+        --lime-ink: #3e8206;
+        --terra-tint: #fff0e5;
+        --terra-ink: #a83e06;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+        line-height: 1.7;
+      }
+      .hero {
+        background: linear-gradient(155deg, var(--forest-1) 0%, var(--forest-2) 100%);
+        color: #f7faf5;
+        padding: 56px 20px 52px;
+      }
+      .wrap { width: min(760px, 100%); margin: 0 auto; }
+      .brand-row { display: flex; align-items: center; gap: 16px; margin-bottom: 22px; }
+      .app-icon {
+        width: 72px;
+        height: 72px;
+        border-radius: 18px;
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+      }
+      .badge {
+        display: inline-block;
+        padding: 3px 10px;
+        border-radius: 999px;
+        background: rgba(138, 214, 43, 0.18);
+        color: #b7f55a;
+        font-size: 12px;
+        font-weight: 700;
+        margin-bottom: 6px;
+      }
+      h1 {
+        margin: 0;
+        font-size: clamp(30px, 6vw, 44px);
+        line-height: 1.12;
+        letter-spacing: -0.03em;
+      }
+      .subtitle {
+        margin: 12px 0 0;
+        max-width: 560px;
+        color: rgba(247, 250, 245, 0.8);
+        font-size: 16px;
+      }
+      .content { padding: 34px 20px 72px; }
+      .features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 12px;
+        margin-bottom: 28px;
+      }
+      .feat {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 18px;
+      }
+      .feat .tag {
+        display: inline-block;
+        padding: 2px 9px;
+        border-radius: 999px;
+        font-size: 11.5px;
+        font-weight: 700;
+        background: var(--lime-tint);
+        color: var(--lime-ink);
+        margin-bottom: 8px;
+      }
+      .feat.warm .tag { background: var(--terra-tint); color: var(--terra-ink); }
+      .feat h3 { margin: 0 0 6px; font-size: 16px; }
+      .feat p { margin: 0; font-size: 13.5px; color: var(--soft); }
+      h2.sec-title { margin: 0 0 12px; font-size: 19px; letter-spacing: -0.02em; }
+      .links { display: grid; gap: 10px; }
+      a.link-card {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+        text-decoration: none;
+        color: inherit;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 15px 18px;
+        transition: border-color .16s ease, transform .16s ease;
+      }
+      a.link-card:hover { border-color: var(--lime-deep); transform: translateY(-1px); }
+      .link-card strong { display: block; font-size: 15.5px; }
+      .link-card span { display: block; font-size: 13px; color: var(--soft); }
+      .arrow { color: var(--lime-ink); font-weight: 800; font-size: 18px; flex-shrink: 0; }
+      footer {
+        margin-top: 32px;
+        padding-top: 18px;
+        border-top: 1px solid var(--line);
+        font-size: 13px;
+        color: var(--soft);
+      }
+      footer a { color: var(--lime-ink); font-weight: 700; text-decoration: none; }
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="wrap">
+        <div class="brand-row">
+          <img class="app-icon" src="./app-icon.png" alt="备餐官 App 图标" />
+          <div>
+            <span class="badge">iOS · iPadOS</span>
+            <h1>备餐官</h1>
+          </div>
+        </div>
+        <p class="subtitle">中式家常减脂带饭 · 一周排餐与整包买菜清单。周一到周五吃什么、怎么整包买齐不浪费，打开就排好。</p>
+      </div>
+    </header>
+
+    <main class="content">
+      <div class="wrap">
+        <div class="features">
+          <div class="feat">
+            <span class="tag">84 道家常菜</span>
+            <h3>减脂也能吃热乎中餐</h3>
+            <p>72 道可带饭便当 + 12 道冬季轻卡小锅，搭配高复用食材池，少洗锅、少开调料瓶。</p>
+          </div>
+          <div class="feat">
+            <span class="tag">整包汇总</span>
+            <h3>一张买菜清单直接买齐</h3>
+            <p>按克重合并一周用量、扣除家里已有，并支持一键导出到 iPhone「提醒事项」。</p>
+          </div>
+          <div class="feat warm">
+            <span class="tag">分次备餐</span>
+            <h3>周日备一半，周中再补一顿</h3>
+            <p>海鲜与蛋类自动排在前两天并提示彻底熟透；一步一屏大字跟做同步灵动岛计时。</p>
+          </div>
+          <div class="feat">
+            <span class="tag">智能整理</span>
+            <h3>冰箱剩菜与社媒菜谱改造</h3>
+            <p>拍冰箱自动勾选可用食材，粘贴小红书/抖音文案一键按你的目标和忌口改好。</p>
+          </div>
+        </div>
+
+        <h2 class="sec-title">官方说明与用户支持</h2>
+        <div class="links">
+          <a class="link-card" href="./privacy.html">
+            <div>
+              <strong>隐私政策</strong>
+              <span>说明本地沙盒存储、按需权限、匿名统计与 AI 识别的数据边界。</span>
+            </div>
+            <span class="arrow">→</span>
+          </a>
+          <a class="link-card" href="./terms.html">
+            <div>
+              <strong>服务条款与订阅说明</strong>
+              <span>说明年会员方案、7 天免费试用规则、取消续费路径与饮食安全提示。</span>
+            </div>
+            <span class="arrow">→</span>
+          </a>
+          <a class="link-card" href="./support.html">
+            <div>
+              <strong>技术支持与常见问题</strong>
+              <span>排餐买菜、灵动岛计时、导出提醒事项、恢复购买与作者联系邮箱。</span>
+            </div>
+            <span class="arrow">→</span>
+          </a>
+        </div>
+
+        <footer>
+          开发与维护：<a href="https://doublewaterapps.com/">doublewaterapps.com</a> · 联系邮箱：<a href="mailto:panyang20020203@gmail.com">panyang20020203@gmail.com</a><br />
+          最后更新：2026 年 12 月 26 日
+        </footer>
+      </div>
+    </main>
+  </body>
+</html>
