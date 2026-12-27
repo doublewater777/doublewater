@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>隐私政策 — 备餐官</title>
-    <meta name="description" content="备餐官隐私政策：我们如何保护你在 App 中的本地数据、权限与 AI 识别信息。" />
+    <meta name="description" content="备餐官隐私政策：我们如何保护你在 App 中的本地数据与按需权限信息。" />
     <style>
       :root {
         --bg: #f9f9f7;
@@ -51,7 +51,6 @@
         <h2>2. 权限按需申请说明</h2>
         <ul>
           <li><strong>定位权限（仅使用期间）</strong>：仅在你主动点击「定位」时请求，用于匹配所在城市的参考菜价档位；拒绝后可手动选择城市，我们不会在后台追踪你的位置或上传精确经纬度。</li>
-          <li><strong>相册读取权限</strong>：仅在你主动选择社媒菜谱截图或冰箱照片时读取你选中的单张图片，不会扫描整个相册。</li>
           <li><strong>相册写入权限</strong>：仅在你主动保存「一周食单便当长图」时写入系统相册。</li>
           <li><strong>提醒事项权限</strong>：仅在你主动点击「提醒事项」导出按钮时请求，用于将本周未买食材写入系统提醒事项列表「备餐官买菜清单」。</li>
           <li><strong>通知与实时活动（灵动岛）</strong>：仅在你主动开启提醒或点击跟做计时后，用于发送每周备餐提醒、烹饪计时提醒，以及在灵动岛和锁屏展示当前烹饪步骤倒计时。</li>
@@ -59,17 +58,7 @@
       </section>
 
       <section>
-        <h2>3. 智能识别与第三方 AI 接口披露</h2>
-        <p>使用「导入社媒菜谱」和「拍冰箱识别食材」时，我们按以下优先级处理内容：</p>
-        <ul>
-          <li><strong>第一优先级（Apple 本机能力）</strong>：优先使用 Apple Vision 文字/物体识别以及兼容设备上的 Apple 智能（Foundation Models）在本机完成结构化提取，不向外部服务器上传文案或图片。</li>
-          <li><strong>第二优先级（阿里云百炼 · 通义千问 AI）</strong>：当设备不支持本机 Apple 智能或使用冰箱照片视觉识别且已启用云端能力时，当前菜谱文案或压缩后的单张照片会通过加密 HTTPS 传输至阿里云百炼（DashScope）通义千问多模态模型（<code>qwen3.7-flash</code>）进行一次性结构化解析，结果仅返回至用户本人设备用于整理私有食单，不做公开内容分发，亦不用于训练模型。相关算法备案信息：<strong>达摩院交互式多能型合成算法（网信算备330110507206401230035号）</strong>。</li>
-          <li><strong>离线兜底</strong>：无网络或未启用云端接口时，自动退回本机规则与视觉关键词匹配。</li>
-        </ul>
-      </section>
-
-      <section>
-        <h2>4. 匿名统计、A/B 实验与订阅服务</h2>
+        <h2>3. 匿名统计、A/B 实验与订阅服务</h2>
         <ul>
           <li><strong>PostHog 匿名使用统计</strong>：用于统计核心流程转化与功能体验改进（如页面打开、排餐完成、导出点击等匿名事件），不关联真实姓名、手机号或具体菜谱照片。</li>
           <li><strong>Apple StoreKit 2 与 RevenueCat</strong>：会员购买、试用资格判断与恢复购买均通过 Apple ID 与 StoreKit 2 完成；RevenueCat 仅用于匿名订阅状态校验与权益同步。我们不会接触、收集或保存你的银行卡号或支付密码。</li>
@@ -77,12 +66,12 @@
       </section>
 
       <section>
-        <h2>5. 导出、删除与未成年人保护</h2>
+        <h2>4. 导出、删除与未成年人保护</h2>
         <p>你可随时在 App 内「我的 → 导出食单备份」保存本地记录；卸载应用即可彻底清除本机全部数据。本应用面向成年人日常备餐规划，不主动收集未满 14 周岁儿童的个人信息。</p>
       </section>
 
       <section>
-        <h2>6. 联系我们</h2>
+        <h2>5. 联系我们</h2>
         <p>如对本隐私政策或数据处理有任何疑问、建议或投诉，请发送邮件至：<a href="mailto:panyang20020203@gmail.com">panyang20020203@gmail.com</a>。</p>
       </section>
     </main>
